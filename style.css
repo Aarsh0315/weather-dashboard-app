@@ -1,0 +1,294 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background-image:
+    url("Images/hero-bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    font-family:'Inter',sans-serif;
+}
+
+.container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.container h1{
+    font-family:'Inter',sans-serif;
+    font-size:22px;
+    font-weight:500;
+    color:white;
+    letter-spacing:5px;
+    margin-bottom:30px;
+}
+
+
+/* SEARCH */
+
+.search-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:25px;
+}
+
+.search{
+    width:260px;
+
+    padding:14px 20px;
+
+    border:none;
+    outline:none;
+
+    border-radius:18px;
+
+    background:
+    rgba(255,255,255,.18);
+
+    backdrop-filter:
+    blur(12px);
+
+    color:white;
+
+    font-size:16px;
+
+    font-family:'Inter',sans-serif;
+
+    border:
+    1px solid rgba(255,255,255,.25);
+}
+
+.search::placeholder{
+    color:
+    rgba(255,255,255,.75);
+}
+
+.btn{
+    padding:14px 24px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:white;
+
+    color:#3d5cff;
+
+    font-size:15px;
+
+    font-family:'Inter',sans-serif;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:
+    translateY(-2px);
+
+    opacity:.9;
+}
+
+
+/* MAIN CARD */
+
+.weather-main{
+    width:760px;
+
+    min-height:340px;
+    
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:35px;
+
+    padding:35px 45px;
+
+    border-radius:28px;
+
+    background:
+    rgba(255,255,255,.15);
+
+    backdrop-filter:
+    blur(12px);
+
+    border:
+    1px solid rgba(255,255,255,.25);
+
+    box-shadow:
+    0 12px 35px rgba(0,0,0,.2);
+}
+
+
+/* LEFT */
+
+.left-content{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.left-content h2{
+    font-family:'Oswald',sans-serif;
+
+    font-size:56px;
+
+    font-weight:600;
+
+    color:white;
+
+    line-height:1;
+}
+
+.left-content h3{
+    font-family:'Inter',sans-serif;
+
+    font-size:28px;
+
+    font-weight:300;
+
+    color:white;
+
+    margin-top:8px;
+}
+
+.date,
+.wind,
+.humidity{
+    font-family:'Inter',sans-serif;
+
+    font-size:18px;
+
+    font-weight:300;
+
+    color:white;
+
+    opacity:.9;
+}
+
+
+/* CENTER */
+
+.center-content{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    gap:12px;
+}
+
+.center-content img{
+    width:150px;
+}
+
+.center-content h4{
+    font-family:'Inter',sans-serif;
+
+    font-size:20px;
+
+    font-weight:300;
+
+    color:white;
+
+    letter-spacing:1px;
+
+    text-align:center;
+}
+
+
+/* RIGHT */
+
+.right-content{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+    justify-content:center;
+
+    gap:18px;
+}
+
+.temp-range{
+    font-family:'Inter',sans-serif;
+
+    font-size:24px;
+
+    color:white;
+
+    opacity:.9;
+}
+
+.degree{
+    font-family:'Inter',sans-serif;
+
+    font-size:82px;
+
+    font-weight:700;
+
+    color:white;
+
+    line-height:1;
+}
+
+
+/* FORECAST */
+
+.forecast{
+    width:760px;
+
+    display:flex;
+    
+    justify-content:space-around;
+
+    margin-top:25px;
+
+    padding:22px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,.15);
+
+    backdrop-filter:
+    blur(10px);
+
+    border:
+    1px solid rgba(255,255,255,.25);
+}
+
+.day-card{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+
+    color:white;
+}
+
+.day-card h5{
+    font-size:18px;
+    font-weight:500;
+}
