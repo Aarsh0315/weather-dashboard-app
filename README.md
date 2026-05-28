@@ -20,7 +20,7 @@ A modern weather dashboard built using HTML, CSS and JavaScript with live weathe
 
 ## WEBSITE
 
-[(Add screenshot here)](https://aarsh0315.github.io/weather-dashboard-app/)
+(https://aarsh0315.github.io/weather-dashboard-app/)
 
 ## Author
 
