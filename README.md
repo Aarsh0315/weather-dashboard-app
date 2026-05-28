@@ -18,9 +18,9 @@ A modern weather dashboard built using HTML, CSS and JavaScript with live weathe
 - JavaScript
 - WeatherAPI
 
-## Screenshot
+## WEBSITE
 
-(Add screenshot here)
+[(Add screenshot here)](https://aarsh0315.github.io/weather-dashboard-app/)
 
 ## Author
 
